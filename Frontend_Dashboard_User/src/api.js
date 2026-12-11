@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-export const API_BASE = process.env.REACT_APP_API_URL || 'http://localhost:8000';
+export const API_BASE = process.env.REACT_APP_API_URL || '';
 
 const api = axios.create({ baseURL: API_BASE });
 
@@ -16,7 +16,7 @@ api.interceptors.response.use(
     if (err?.response?.status === 401) {
       localStorage.removeItem('ms_token');
       localStorage.removeItem('ms_user');
-      window.location.href = '/login';
+      window.location.href = '/dashboard/login';
     }
     // Normalize FastAPI 422 validation errors into a readable string
     // (prevents "Objects are not valid as a React child" crashes).

@@ -5,7 +5,7 @@ import { FiCopy, FiEdit2, FiEye, FiPercent, FiPlus, FiTrash2, FiUsers } from 're
 import { createReseller, deleteReseller, listResellers, resellerCustomers, updateReseller } from '../api';
 import { Empty, Loading, btnGhost, btnPrimary, inputCls } from '../components/ui';
 
-const STORE_URL = process.env.REACT_APP_STORE_URL || 'http://localhost:3000';
+const STORE_URL = process.env.REACT_APP_STORE_URL || window.location.origin;
 
 const empty = { username: '', email: '', password: '', referral_code: '', commission_rate: '10', discount_max: '1' };
 

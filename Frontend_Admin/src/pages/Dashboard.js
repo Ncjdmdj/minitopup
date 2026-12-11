@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   Chart as ChartJS, ArcElement, BarElement, CategoryScale, Filler, Legend,
   LinearScale, LineElement, PointElement, Tooltip,
@@ -122,7 +123,7 @@ export default function Dashboard() {
       <div className="bg-white rounded-xl shadow-sm mt-2 overflow-hidden">
         <div className="p-5 border-b flex items-center justify-between">
           <h2 className="font-bold">Recent Activity</h2>
-          <a href="/activity" className="text-sm text-indigo-600 hover:underline">View all</a>
+          <Link to="/activity" className="text-sm text-indigo-600 hover:underline">View all</Link>
         </div>
         <div className="divide-y">
           {activity.length === 0 && <p className="p-5 text-gray-400 text-center">No activity yet</p>}

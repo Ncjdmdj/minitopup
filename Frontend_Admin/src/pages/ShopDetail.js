@@ -74,7 +74,7 @@ export default function ShopDetail() {
           {shop.status === 'active'
             ? <button onClick={toggleStatus} className={btnGhost}>Suspend</button>
             : <button onClick={toggleStatus} className={btnPrimary}>Activate</button>}
-          <a href={`http://localhost:3000/${shop.username}`} target="_blank" rel="noreferrer" className={btnGhost}>Visit ↗</a>
+          <a href={`/${shop.username}`} target="_blank" rel="noreferrer" className={btnGhost}>Visit ↗</a>
         </div>
       </div>
 

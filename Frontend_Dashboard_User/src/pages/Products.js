@@ -97,7 +97,7 @@ export default function Products() {
                   <td className="px-4 py-3">{p.featured ? '⭐' : '—'}</td>
                   <td className="px-4 py-3">
                     <div className="flex gap-1">
-                      <a href={`http://localhost:3000/${user.username}/product/${p.id}`} target="_blank" rel="noreferrer" className="p-2 rounded-lg hover:bg-slate-100 text-slate-600" title="View in store"><FiEye /></a>
+                      <a href={`/${user.username}/product/${p.id}`} target="_blank" rel="noreferrer" className="p-2 rounded-lg hover:bg-slate-100 text-slate-600" title="View in store"><FiEye /></a>
                       <Link to={`/products/${p.id}/edit`} className="p-2 rounded-lg hover:bg-slate-100 text-slate-600" title="Edit"><FiEdit /></Link>
                       <button onClick={() => remove(p)} className="p-2 rounded-lg hover:bg-red-50 text-red-500" title="Delete"><FiTrash2 /></button>
                     </div>

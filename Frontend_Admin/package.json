@@ -2,6 +2,7 @@
   "name": "frontend-admin",
   "version": "1.0.0",
   "private": true,
+  "homepage": "/admin",
   "dependencies": {
     "axios": "^1.7.9",
     "chart.js": "^4.5.1",
@@ -14,7 +15,7 @@
     "react-scripts": "5.0.1"
   },
   "scripts": {
-    "start": "set PORT=3001&& react-scripts start",
+    "start": "PORT=3001 HOST=0.0.0.0 react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"

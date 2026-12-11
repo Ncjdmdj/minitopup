@@ -58,7 +58,7 @@ export default function Dashboard() {
     <div>
       <div className="flex items-center justify-between mb-6">
         <h1 className="text-2xl font-bold">Dashboard Overview</h1>
-        <a href={`http://localhost:3000/${user.username}`} target="_blank" rel="noreferrer"
+        <a href={`/${user.username}`} target="_blank" rel="noreferrer"
            className="bg-white border border-gray-300 hover:bg-gray-50 px-4 py-2 rounded-lg text-sm font-medium">
           View my storefront ↗
         </a>

@@ -1,0 +1,30 @@
+{
+  "name": "minishop-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "Frontend_User",
+    "Frontend_Dashboard_User",
+    "Frontend_Admin",
+    "Frontend_Reseller",
+    "Frontend_Telegram_Mini_APP"
+  ],
+  "scripts": {
+    "build:user": "node -e \"require('child_process').execSync('node node_modules/react-scripts/bin/react-scripts.js build', {cwd: 'Frontend_User', stdio: 'inherit', env: {...process.env, DISABLE_ESLINT_PLUGIN: 'true', CI: 'false'}})\"",
+    "build:dashboard": "node -e \"require('child_process').execSync('node node_modules/react-scripts/bin/react-scripts.js build', {cwd: 'Frontend_Dashboard_User', stdio: 'inherit', env: {...process.env, DISABLE_ESLINT_PLUGIN: 'true', CI: 'false'}})\"",
+    "build:admin": "node -e \"require('child_process').execSync('node node_modules/react-scripts/bin/react-scripts.js build', {cwd: 'Frontend_Admin', stdio: 'inherit', env: {...process.env, DISABLE_ESLINT_PLUGIN: 'true', CI: 'false'}})\"",
+    "build:reseller": "node -e \"require('child_process').execSync('node node_modules/react-scripts/bin/react-scripts.js build', {cwd: 'Frontend_Reseller', stdio: 'inherit', env: {...process.env, DISABLE_ESLINT_PLUGIN: 'true', CI: 'false'}})\"",
+    "build:miniapp": "node -e \"require('child_process').execSync('node node_modules/react-scripts/bin/react-scripts.js build', {cwd: 'Frontend_Telegram_Mini_APP', stdio: 'inherit', env: {...process.env, DISABLE_ESLINT_PLUGIN: 'true', CI: 'false'}})\"",
+    "build": "npm run build:user && npm run build:dashboard && npm run build:admin && npm run build:reseller && npm run build:miniapp",
+    "dev": "node server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

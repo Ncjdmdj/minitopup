@@ -1,0 +1,5 @@
+{
+  "name": "Mini Shop",
+  "description": "Multi-store e-commerce platform with storefronts, shop owner dashboard, admin panel, reseller dashboard, and Telegram Mini App.",
+  "requestFramePermissions": []
+}

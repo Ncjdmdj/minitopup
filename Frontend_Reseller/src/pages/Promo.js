@@ -4,7 +4,7 @@ import { FiCopy, FiPercent, FiSave, FiTag } from 'react-icons/fi';
 import { resellerMe, resellerPromo } from '../api';
 import { Loading, inputCls } from '../components/ui';
 
-const STORE_URL = process.env.REACT_APP_STORE_URL || 'http://localhost:3000';
+const STORE_URL = process.env.REACT_APP_STORE_URL || window.location.origin;
 
 export default function Promo() {
   const [me, setMe] = useState(null);

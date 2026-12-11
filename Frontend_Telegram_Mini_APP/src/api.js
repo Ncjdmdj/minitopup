@@ -12,7 +12,7 @@ const API = rawApi ? rawApi.replace(/\/+$/, '') : '';
 // Images (banners, logos, products, QR) are stored on the real backend host.
 const MEDIA = (
   process.env.REACT_APP_MEDIA_URL ||
-  'http://localhost:8000'  // local study default - set REACT_APP_MEDIA_URL to your own host
+  ''
 ).replace(/\/+$/, '');
 
 let _token = '';

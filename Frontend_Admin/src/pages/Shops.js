@@ -257,7 +257,7 @@ export default function Shops() {
               <button onClick={() => { toggleStatus(detailShop); setDetailShop(null); }} className={btnGhost}>
                 {detailShop.status === 'active' ? 'Suspend' : 'Activate'}
               </button>
-              <a href={`http://localhost:3000/${detailShop.username}`} target="_blank" rel="noreferrer" className={btnGhost}>Visit storefront ↗</a>
+              <a href={`/${detailShop.username}`} target="_blank" rel="noreferrer" className={btnGhost}>Visit storefront ↗</a>
               <button onClick={() => remove(detailShop)} className={btnDanger}>Delete Shop</button>
             </div>
           </div>

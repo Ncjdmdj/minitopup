@@ -2,6 +2,7 @@
   "name": "frontend-telegram-mini-app",
   "version": "0.1.0",
   "private": true,
+  "homepage": "/miniapp",
   "description": "MiniShop Cambodia - Telegram Mini App storefront per shop (banner, Khmer welcome, auto Telegram login, ABA KHQR checkout)",
   "dependencies": {
     "react": "^18.2.0",

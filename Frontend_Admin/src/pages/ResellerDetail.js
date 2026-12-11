@@ -5,7 +5,7 @@ import { FiArrowLeft, FiCopy, FiDollarSign, FiPercent, FiShoppingBag, FiTag, FiU
 import { getReseller } from '../api';
 import { Loading } from '../components/ui';
 
-const STORE_URL = process.env.REACT_APP_STORE_URL || 'http://localhost:3000';
+const STORE_URL = process.env.REACT_APP_STORE_URL || window.location.origin;
 
 const fmtDate = (iso) => (iso ? new Date(iso).toLocaleDateString() : '—');
 

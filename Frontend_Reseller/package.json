@@ -2,6 +2,7 @@
   "name": "minishop-frontend-reseller",
   "version": "1.0.0",
   "private": true,
+  "homepage": "/reseller",
   "dependencies": {
     "axios": "^1.7.9",
     "chart.js": "^4.4.7",
@@ -14,7 +15,7 @@
     "react-scripts": "5.0.1"
   },
   "scripts": {
-    "start": "set PORT=3002&& react-scripts start",
+    "start": "PORT=3005 HOST=0.0.0.0 react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
